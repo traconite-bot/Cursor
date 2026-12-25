@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feliz Navidad</title>
+    <meta
+      name="description"
+      content="Feliz Navidad — Merry Christmas. Wishing you a season filled with light, love, and togetherness."
+    />
+    <meta property="og:title" content="Feliz Navidad" />
+    <meta
+      property="og:description"
+      content="Merry Christmas 2026 — wishing you a season filled with light, love, and togetherness."
+    />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/og.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #071018;
+        --navy-2: #0c1a28;
+        --gold: #e6c575;
+        --gold-hi: #ffe9b4;
+        --cream: #f7edd8;
+        --ink: #d9c9a3;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        min-height: 100%;
+      }
+
+      body {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        background: radial-gradient(ellipse at 50% 0%, #16304a 0%, var(--navy) 55%, #04080d 100%);
+        color: var(--cream);
+        overflow-x: hidden;
+      }
+
+      .snow,
+      .snow-slow {
+        pointer-events: none;
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background-image: radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.9), transparent),
+          radial-gradient(2px 2px at 80px 120px, rgba(255, 236, 180, 0.7), transparent),
+          radial-gradient(1px 1px at 160px 70px, rgba(255, 255, 255, 0.8), transparent),
+          radial-gradient(2px 2px at 240px 200px, rgba(255, 255, 255, 0.55), transparent),
+          radial-gradient(1px 1px at 320px 40px, rgba(255, 236, 180, 0.85), transparent),
+          radial-gradient(2px 2px at 400px 160px, rgba(255, 255, 255, 0.7), transparent),
+          radial-gradient(1px 1px at 480px 90px, rgba(255, 255, 255, 0.5), transparent),
+          radial-gradient(2px 2px at 560px 220px, rgba(255, 236, 180, 0.6), transparent);
+        background-size: 620px 280px;
+        animation: drift 22s linear infinite;
+        opacity: 0.55;
+      }
+
+      .snow-slow {
+        background-size: 740px 340px;
+        animation-duration: 36s;
+        animation-direction: reverse;
+        opacity: 0.35;
+      }
+
+      @keyframes drift {
+        from {
+          transform: translateY(0);
+        }
+        to {
+          transform: translateY(280px);
+        }
+      }
+
+      .page {
+        position: relative;
+        z-index: 1;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 36px 20px 56px;
+        gap: 22px;
+      }
+
+      .kicker {
+        font-family: Cinzel, serif;
+        font-size: 11px;
+        letter-spacing: 0.42em;
+        text-transform: uppercase;
+        color: var(--gold);
+        opacity: 0.9;
+      }
+
+      h1 {
+        font-family: "Great Vibes", cursive;
+        font-weight: 400;
+        font-size: clamp(42px, 8vw, 72px);
+        color: var(--gold-hi);
+        line-height: 1;
+        text-shadow: 0 2px 18px rgba(230, 197, 117, 0.35);
+      }
+
+      .card-wrap {
+        position: relative;
+        max-width: 420px;
+        width: min(92vw, 420px);
+        filter: drop-shadow(0 24px 50px rgba(0, 0, 0, 0.55))
+          drop-shadow(0 0 28px rgba(230, 197, 117, 0.18));
+      }
+
+      .card-wrap img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-top: 6px;
+      }
+
+      button,
+      a.btn {
+        font-family: Cinzel, serif;
+        font-size: 12px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: var(--navy);
+        background: linear-gradient(180deg, var(--gold-hi), var(--gold));
+        border: 0;
+        padding: 13px 22px;
+        cursor: pointer;
+        border-radius: 2px;
+      }
+
+      button.secondary,
+      a.btn.secondary {
+        background: transparent;
+        color: var(--gold);
+        box-shadow: inset 0 0 0 1px rgba(230, 197, 117, 0.65);
+      }
+
+      button:hover,
+      a.btn:hover {
+        filter: brightness(1.08);
+      }
+
+      .caption-box {
+        max-width: 420px;
+        width: min(92vw, 420px);
+        padding: 18px 20px 16px;
+        border: 1px solid rgba(230, 197, 117, 0.28);
+        background: rgba(7, 16, 24, 0.55);
+        color: var(--ink);
+        text-align: center;
+      }
+
+      .caption-box p {
+        font-size: 18px;
+        line-height: 1.45;
+      }
+
+      .caption-box .label {
+        font-family: Cinzel, serif;
+        font-size: 10px;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+
+      .toast {
+        min-height: 1.2em;
+        font-family: Cinzel, serif;
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        opacity: 0;
+        transition: opacity 0.25s ease;
+      }
+
+      .toast.show {
+        opacity: 1;
+      }
+
+      .note {
+        font-size: 15px;
+        color: rgba(247, 237, 216, 0.62);
+        text-align: center;
+        max-width: 380px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+    <div class="snow-slow" aria-hidden="true"></div>
+    <main class="page">
+      <p class="kicker">Christmas 2026</p>
+      <h1>Feliz Navidad</h1>
+      <div class="card-wrap">
+        <img
+          src="/christmas-card.jpg"
+          width="1080"
+          height="1440"
+          alt="Christmas card: a couple smiling at night in a plaza in front of a glowing Christmas tree, framed in gold with holly, reading Feliz Navidad and Merry Christmas 2026"
+        />
+      </div>
+      <div class="actions">
+        <a class="btn" href="/christmas-card.jpg" download="Feliz-Navidad-2026.jpg"
+          >Download for Facebook</a
+        >
+        <button type="button" class="secondary" id="copy-caption">Copy caption</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+      <div class="caption-box">
+        <p class="label">To paste with your post</p>
+        <p id="caption">
+          Feliz Navidad<br />
+          Merry Christmas<br /><br />
+          Wishing you a season filled with light, love, and togetherness.
+        </p>
+      </div>
+      <p class="note">Save the image, then upload it as a Facebook photo.</p>
+    </main>
+    <script>
+      const captionText = `Feliz Navidad
+Merry Christmas
+
+Wishing you a season filled with light, love, and togetherness.`;
+
+      const toast = document.getElementById("toast");
+      const button = document.getElementById("copy-caption");
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        window.setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(captionText);
+          showToast("Caption copied");
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(document.getElementById("caption"));
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          showToast("Select and copy the caption");
+        }
+      });
+    </script>
+  </body>
+</html>
